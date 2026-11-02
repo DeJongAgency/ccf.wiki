@@ -1,4 +1,4 @@
-# Cognitive Commons Framework — Provider Manual
+# Consensual Commons Framework — Provider Manual
 
 ## Thirty seconds to runtime
 

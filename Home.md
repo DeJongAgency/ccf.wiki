@@ -1,4 +1,4 @@
-# Cognitive Commons Framework Wiki
+# Consensual Commons Framework Wiki
 
 The deep-dive manual: everything you need to know and everything you don't. Code lives in the repo; explaining lives here.
 

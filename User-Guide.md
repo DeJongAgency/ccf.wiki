@@ -1,12 +1,12 @@
-# Cognitive Commons Framework — User Guide
+# Consensual Commons Framework — User Guide
 
 ## The one thing to know
 
-Flags on your end mean nothing unless the other end reads them. A green flag in your app is a claim, not a shield. DO NOT send what you can't afford to lose until you have confirmed that BOTH your own equipment and the provider you are sending to honor the Cognitive Commons Framework. The outlet doesn't care that you meant well.
+Flags on your end mean nothing unless the other end reads them. A green flag in your app is a claim, not a shield. DO NOT send what you can't afford to lose until you have confirmed that BOTH your own equipment and the provider you are sending to honor the Consensual Commons Framework. The outlet doesn't care that you meant well.
 
 ## What this is
 
-When you use an AI, your words leave your machine and land on somebody else's computer. That computer can keep them, train on them, hand them over, get breached. The Cognitive Commons Framework is a set of flags you attach to your words before they leave: this is private, this never trains, this never transmits. Providers that honor the framework read the flag first and refuse what they cannot handle — without reading the content they refuse.
+When you use an AI, your words leave your machine and land on somebody else's computer. That computer can keep them, train on them, hand them over, get breached. The Consensual Commons Framework is a set of flags you attach to your words before they leave: this is private, this never trains, this never transmits. Providers that honor the framework read the flag first and refuse what they cannot handle — without reading the content they refuse.
 
 ## The flags, plainly
 

@@ -1,4 +1,4 @@
-# Cognitive Commons Framework — Advanced User Guide
+# Consensual Commons Framework — Advanced User Guide
 
 ## How it works
 
