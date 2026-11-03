@@ -43,4 +43,4 @@ The post-founding draft CCRFCs (Unknown-Handling, Title-Clarification, Format-Op
 
 - [[Changelog]]: the 2026-11-02 rename entry, with filing detail.
 - [[CCRFC Index]]: the spec documents, what each one governs, how to cite.
-- Discussion announcement: [CCF is now the Consensual Commons Framework](https://github.com/DeJongAgency/ccf/discussions) (Announcements category)
+- Discussion announcement: [CCF is now the Consensual Commons Framework](https://github.com/DeJongAgency/ccf/discussions/3) (Announcements category)
