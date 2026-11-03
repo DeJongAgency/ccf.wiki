@@ -37,7 +37,7 @@ The post-founding draft CCRFCs (Unknown-Handling, Title-Clarification, Format-Op
 ## Open questions
 
 - "Consensual" carries a strong everyday association with sexual consent. In this framework it reads as consent-governed. Whether that association helps or hurts adoption is untested.
-- The title form for checksum-identified CCRFCs (no frozen number) is not defined in the format successor's §3. The notice and successors use "<Framework> - <title>" with no number. A later CCRFC SHOULD settle the form.
+- The title form for checksum-identified CCRFCs (no frozen number) is not defined in the format successor's §3. The notice and successors use `"<Framework> - <title>"` with no number. A later CCRFC SHOULD settle the form.
 
 ## See also
 
